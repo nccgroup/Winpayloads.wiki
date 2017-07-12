@@ -5,6 +5,6 @@
 * An internet connection (Duh)
 
 ## Getting started
-* https://github.com/nccgroup/Winpayloads/wiki/Installation
+* Check out the [Installation](https://github.com/nccgroup/Winpayloads/wiki/Installation) page
 * Start Winpayloads `./Winpayloads.py`  
 * Type `help` or `?` to get a detailed help page
