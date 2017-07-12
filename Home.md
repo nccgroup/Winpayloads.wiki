@@ -5,5 +5,5 @@
 * An internet connection (Duh)
 
 ## Getting started
-* Start Winpayloads ./Winpayloads.py  
-* Type 'help' or '?' to get a detailed help page
+* Start Winpayloads `./Winpayloads.py`  
+* Type `help` or `?` to get a detailed help page
