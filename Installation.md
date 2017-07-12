@@ -1,19 +1,19 @@
 # Installation
-`git clone https://github.com/nccgroup/Winpayloads.git`  
-`cd Winpayloads`  
-`./setup.sh`  
+1. `git clone https://github.com/nccgroup/Winpayloads.git`  
+2. `cd Winpayloads`  
+3. `./setup.sh`  
 
 Simple eh?
 
 ## setup.sh will...
-installs 32bit binarys and deps  
-installs wine32  
-installs python(windows)  
-installs python extras(windows)  
-installs pyinstaller  
-installs impacket  
-generates certificates  
-downloads psexecspray module (https://github.com/Charliedean/PsexecSpray/)  
+* installs 32bit binarys and deps  
+* installs wine32  
+* installs python(windows)  
+* installs python extras(windows)  
+* installs pyinstaller  
+* installs impacket  
+* generates certificates  
+* downloads psexecspray module (https://github.com/Charliedean/PsexecSpray/)  
 
 
 ## Errors?  
