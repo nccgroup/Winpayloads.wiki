@@ -6,14 +6,14 @@
 Simple eh?
 
 ## setup.sh will...
-* installs 32bit binarys and deps  
-* installs wine32  
-* installs python(windows)  
-* installs python extras(windows)  
-* installs pyinstaller  
-* installs impacket  
-* generates certificates  
-* downloads psexecspray module (https://github.com/Charliedean/PsexecSpray/)  
+* install 32bit binarys and deps  
+* install wine32  
+* install python(windows)  
+* install python extras(windows)  
+* install pyinstaller  
+* install impacket  
+* generate certificates  
+* download psexecspray module (https://github.com/Charliedean/PsexecSpray/)  
 
 
 ## Errors?  
