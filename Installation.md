@@ -8,8 +8,8 @@ Simple eh?
 ## setup.sh will...
 * install 32bit binarys and deps  
 * install wine32  
-* install python(windows)  
-* install python extras(windows)  
+* install python(wine)  
+* install python extras(wine)  
 * install pyinstaller  
 * install impacket  
 * generate certificates  
