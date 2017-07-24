@@ -16,3 +16,5 @@ The Winpayloads stager is either a reverse or bind tcp connection between the ta
  3. Winpayloads will ask what client to use
  4. The generated payload will be executed on the client without touching disk
  5. Shellz
+
+#### Pictures/video coming soon
