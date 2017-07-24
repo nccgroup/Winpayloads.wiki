@@ -1,1 +1,1 @@
-Winpayloads - https://github.com/nccgroup/ - https://github.com/charliedean/
+Winpayloads - https://github.com/charliedean/
