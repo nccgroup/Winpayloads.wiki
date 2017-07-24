@@ -1,1 +1,1 @@
-Winpayloads - NCCGroup - Charlie Dean
+Winpayloads - https://github.com/nccgroup/ - https://github.com/charliedean/
