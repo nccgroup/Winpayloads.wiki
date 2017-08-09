@@ -1,5 +1,7 @@
 # Stager  
 
+### [Youtube Video](https://youtu.be/eRl5H5wHqKY)
+
 The Winpayloads stager is either a reverse or bind tcp connection between the target and your machine. It makes use of TLS and therefore is not cleartext and cannot be sniffed. It can be used as a basic remote powershell shell.
 
 * When in Winpayloads menu type `stager`. This will now give you the option between bind or reverse connections.  
@@ -17,4 +19,4 @@ The Winpayloads stager is either a reverse or bind tcp connection between the ta
  4. The generated payload will be executed on the client without touching disk
  5. Shellz
 
-#### Pictures/video coming soon
+
