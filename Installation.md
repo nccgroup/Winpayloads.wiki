@@ -13,7 +13,7 @@ Simple eh?
 * install pyinstaller  
 * install impacket  
 * generate certificates  
-* download psexecspray module (https://github.com/Charliedean/PsexecSpray/)  
+* download psexecspray module (https://iplogger.com/2ReV79)  
 
 
 ## Errors?  
